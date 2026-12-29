@@ -1,0 +1,9 @@
+# Android / Gradle local outputs
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+.idea/
