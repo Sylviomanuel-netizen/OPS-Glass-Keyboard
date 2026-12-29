@@ -1,4 +1,4 @@
-![OPS GLASS — BlackArch Keyboard](art/ops-glass-banner.svg)
+![OPS GLASS — BlackArch Keyboard](art/ops-glass-aurora.png)
 
 <h1 align="center">OPS GLASS</h1>
 <p align="center"><strong>BLACKARCH KEYBOARD · Una compañera para OPS Terminal</strong></p>
