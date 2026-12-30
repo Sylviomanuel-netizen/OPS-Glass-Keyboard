@@ -39,6 +39,12 @@ These are **planned goals**, not implemented or audited features. True transpare
 
 Follow [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) for the terminal project. OPS GLASS is intended as its recommended visual and functional keyboard companion once it is built and validated. It will be a separate keyboard app; terminal controls and compatibility still need testing. Existing terminal extra keys are intended to remain independently configurable.
 
+### Aurora · OPS GLASS × OPS Terminal
+
+<p align="center"><a href="art/aurora-ops-terminal-stack.png"><img src="art/aurora-ops-terminal-stack.png" width="300" alt="Aurora development screenshot showing OPS Terminal Stack and translucent OPS GLASS keys"></a></p>
+
+Development screenshot: two Stack shells, Aurora colors and a continuous wallpaper behind the keyboard. The keyboard is a separate prototype; this image is not a release or a device compatibility claim.
+
 ## 04 / Source and licensing
 
 [HeliBoard](https://github.com/HeliBorg/HeliBoard) is the leading foundation candidate. [BlurBoard](https://github.com/HansHolz09/BlurBoard) is being reviewed for window blur, and [Simple Keyboard](https://github.com/rkkr/simple-keyboard) is another candidate. No upstream code has been imported into this repository.
