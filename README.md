@@ -57,6 +57,12 @@ Development screenshot showing the monochrome visual treatment and wallpaper con
 
 Development screenshot highlighting wallpaper continuity and translucent keyboard keys over a multicolor background.
 
+### Alpine Sunset · Stack
+
+<p align="center"><a href="art/alpine-sunset-ops-terminal-stack.png"><img src="art/alpine-sunset-ops-terminal-stack.png" width="300" alt="Development screenshot showing two Stack shells, translucent keyboard and a colorful mountain wallpaper"></a></p>
+
+Development screenshot showing the mountain wallpaper running continuously behind the Stack panels and keyboard.
+
 ## 04 / Source and licensing
 
 [HeliBoard](https://github.com/HeliBorg/HeliBoard) is the leading foundation candidate. [BlurBoard](https://github.com/HansHolz09/BlurBoard) is being reviewed for window blur, and [Simple Keyboard](https://github.com/rkkr/simple-keyboard) is another candidate. No upstream code has been imported into this repository.
