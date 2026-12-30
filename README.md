@@ -45,6 +45,12 @@ Follow [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) for 
 
 Development screenshot: two Stack shells, Aurora colors and a continuous wallpaper behind the keyboard. The keyboard is a separate prototype; this image is not a release or a device compatibility claim.
 
+### Monochrome · Stack
+
+<p align="center"><a href="art/monochrome-ops-terminal-stack.png"><img src="art/monochrome-ops-terminal-stack.png" width="300" alt="Development screenshot showing a black and white Stack layout, geometric wallpaper and monochrome keyboard"></a></p>
+
+Development screenshot showing the monochrome visual treatment and wallpaper continuity behind the keyboard.
+
 ## 04 / Source and licensing
 
 [HeliBoard](https://github.com/HeliBorg/HeliBoard) is the leading foundation candidate. [BlurBoard](https://github.com/HansHolz09/BlurBoard) is being reviewed for window blur, and [Simple Keyboard](https://github.com/rkkr/simple-keyboard) is another candidate. No upstream code has been imported into this repository.
