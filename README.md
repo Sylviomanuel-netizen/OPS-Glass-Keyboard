@@ -51,6 +51,12 @@ Development screenshot: two Stack shells, Aurora colors and a continuous wallpap
 
 Development screenshot showing the monochrome visual treatment and wallpaper continuity behind the keyboard.
 
+### Multicolor · Stack
+
+<p align="center"><a href="art/multicolor-ops-terminal-stack.png"><img src="art/multicolor-ops-terminal-stack.png" width="300" alt="Development screenshot showing Stack shells and translucent keyboard over a multicolor geometric wallpaper"></a></p>
+
+Development screenshot highlighting wallpaper continuity and translucent keyboard keys over a multicolor background.
+
 ## 04 / Source and licensing
 
 [HeliBoard](https://github.com/HeliBorg/HeliBoard) is the leading foundation candidate. [BlurBoard](https://github.com/HansHolz09/BlurBoard) is being reviewed for window blur, and [Simple Keyboard](https://github.com/rkkr/simple-keyboard) is another candidate. No upstream code has been imported into this repository.
