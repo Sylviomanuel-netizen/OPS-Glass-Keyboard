@@ -1,72 +1,63 @@
-![OPS GLASS — BLACKARCH OPS KEYBOARD](art/ops-glass-blackarch-ops.png)
+![OPS GLASS — BLACKARCH OPS Keyboard](art/ops-glass-hero.png)
 
 <h1 align="center">OPS GLASS</h1>
-<p align="center"><strong>BLACKARCH KEYBOARD · An OPS Terminal companion</strong></p>
-
+<p align="center"><strong>BLACKARCH OPS KEYBOARD · An OPS Terminal companion</strong></p>
+<p align="center"><img src="art/ops-glass-icon.png" width="112" alt="OPS GLASS icon"></p>
 <p align="center">
-  <img alt="Status: research and design" src="https://img.shields.io/badge/STATUS-RESEARCH%20%26%20DESIGN-55EFDD?style=for-the-badge">
-  <img alt="Android" src="https://img.shields.io/badge/ANDROID-101827?style=for-the-badge&amp;logo=android&amp;logoColor=55EFDD">
-  <img alt="Aurora: cyan and violet" src="https://img.shields.io/badge/AURORA-CYAN%20%2B%20VIOLET-CF85FF?style=for-the-badge">
+  <img alt="Development alpha" src="https://img.shields.io/badge/STATUS-ALPHA-101015?style=for-the-badge&amp;logo=android&amp;logoColor=55EFDD">
+  <img alt="Android" src="https://img.shields.io/badge/ANDROID-101015?style=for-the-badge&amp;logo=android&amp;logoColor=55EFDD">
+  <img alt="GPL 3.0" src="https://img.shields.io/badge/CODE-GPL--3.0-101015?style=for-the-badge&amp;logo=gnu&amp;logoColor=FF3955">
+  <img alt="OPS Terminal companion" src="https://img.shields.io/badge/OPS_TERMINAL-COMPANION-101015?style=for-the-badge&amp;logo=gnubash&amp;logoColor=55EFDD">
 </p>
 
-[Español](README.es.md) · [Roadmap](ROADMAP.md) · [Security](SECURITY.md) · [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal)
+[Español](README.es.md) · [Roadmap](ROADMAP.md) · [Security](SECURITY.md) · [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) · [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard)
+
+OPS GLASS is an independent Android keyboard prototype designed to complement OPS Terminal. Its Aurora appearance uses cyan, turquoise and dark glass-inspired surfaces. It is a separate project from [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard).
+
+> **ALPHA · DEVELOPMENT SNAPSHOT** — A HeliBoard-based `0.1.1-alpha` debug APK was built as reported by the operator. The source archive here was reconstructed from the pinned upstream source and recorded transformations; the new launcher icon is a later, **unbuilt and untested** branding change. The published source has not been independently built or device-tested. No APK is published here.
 
 ## 01 / Project at a glance
 
-OPS GLASS is a planned independent Android keyboard designed to complement [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) and work with other compatible apps. Its Aurora identity combines cyan, turquoise, violet and dark glass-inspired surfaces.
-
-**Current status: research and design.** There is no keyboard source, APK, downloadable release or validated device compatibility yet. The banner is a concept illustration, not a screenshot.
-
-| Field | Project direction |
+| **FIELD** | **DETAILS** |
 |:---|:---|
+| App | OPS GLASS |
+| Development package | `org.blackarchops.glass.debug` |
+| Source version | `0.1.1-alpha`, version code `2` |
+| Foundation | [HeliBoard 4.2](https://github.com/HeliBorg/HeliBoard), commit `0c60dffb03a4e2e7a37cb82210f5299f93c03979` |
 | Companion | [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) |
-| Proposed package | `org.blackarchops.glass` |
-| Candidate foundation | HeliBoard; final selection pending source and license review |
-| Visual direction | Aurora, BlackArch Red, Monochrome and Violet |
-| Target devices | Moto G 2025 and Pixel 9 with GrapheneOS; validation pending |
+| Identity | Cyan glass, black and red accents |
+| Credits | Juan Favela · SOL (AI assistance); maintained by BLACKARCH OPS |
 
-## 02 / Design goals
+## 02 / Aurora prototype
 
-- Rounded keys and adjustable backgrounds, borders, spacing and keyboard height.
-- Optional blur, animation and key illumination, with readable fallbacks.
-- English and Spanish layouts and optional terminal controls.
-- A terminal mode intended to avoid unwanted autocorrection.
-- A privacy-conscious design targeting no internet permission, telemetry, advertising, root or unnecessary clipboard collection.
+The alpha adds an Aurora palette, rounded keys, borders and OPS GLASS spacebar branding. It requests an alpha-capable IME window with a fallback, but what appears behind a keyboard depends on Android, the underlying app and device compositor. Visual appearance, touch handling, insets, accessibility and transparency remain to be validated for this source snapshot.
 
-These are **planned goals**, not implemented or audited features. True transparency and blur depend on Android, the device and what the underlying app draws. [Transparency research](docs/TRANSPARENCY.md)
+The separate [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard) project uses a different Simple Keyboard foundation. A historical Hacker's Keyboard compatibility experiment remains separate from this HeliBoard-based source archive.
 
-## 03 / Companion to OPS Terminal
+## 03 / Source and build
 
-Follow [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) for the terminal project. OPS GLASS is intended as its recommended visual and functional keyboard companion once it is built and validated. It will be a separate keyboard app; terminal controls and compatibility still need testing. Existing terminal extra keys are intended to remain independently configurable.
+The complete reconstructed source is available as [ops-glass-0.1.1-alpha-source.zip](source/ops-glass-0.1.1-alpha-source.zip), with upstream license files and notices included. SHA-256:
 
-### Aurora · OPS GLASS × OPS Terminal
+```text
+d8865854cb295cff84ded574d0559bd908f9e6d654ab3160667d64862b32a19f  ops-glass-0.1.1-alpha-source.zip
+```
 
-<p align="center"><a href="art/aurora-ops-terminal-stack.png"><img src="art/aurora-ops-terminal-stack.png" width="300" alt="Aurora development screenshot showing OPS Terminal Stack and translucent OPS GLASS keys"></a></p>
+The source uses JDK 17, Android SDK API 37, Gradle 9.7.1 and NDK `28.0.13004108`. After reviewing SDK licenses and installing required components in an appropriate SDK environment:
 
-Development screenshot: two Stack shells, Aurora colors and a continuous wallpaper behind the keyboard. The keyboard is a separate prototype; this image is not a release or a device compatibility claim.
+```bash
+unzip source/ops-glass-0.1.1-alpha-source.zip
+cd ops-glass-0.1.1-alpha
+./gradlew assembleDebug
+```
 
-### Monochrome · Stack
+The new icon and public archive need a fresh build. Do not publish private signing keys or assume this source reproduces any previous binary. See [validation](docs/VALIDATION.md).
 
-<p align="center"><a href="art/monochrome-ops-terminal-stack.png"><img src="art/monochrome-ops-terminal-stack.png" width="300" alt="Development screenshot showing a black and white Stack layout, geometric wallpaper and monochrome keyboard"></a></p>
+## 04 / Privacy and security
 
-Development screenshot showing the monochrome visual treatment and wallpaper continuity behind the keyboard.
+The operator-reported alpha merged manifest declared user dictionary read/write, boot completed and vibration permissions. It did not declare internet, microphone or contacts permissions. Upstream clipboard and gesture-data providers and other data-handling paths still require review; this is not a complete privacy or security audit. See [SECURITY.md](SECURITY.md).
 
-### Multicolor · Stack
+## 05 / Credits and license
 
-<p align="center"><a href="art/multicolor-ops-terminal-stack.png"><img src="art/multicolor-ops-terminal-stack.png" width="300" alt="Development screenshot showing Stack shells and translucent keyboard over a multicolor geometric wallpaper"></a></p>
+Based on [HeliBoard](https://github.com/HeliBorg/HeliBoard), itself derived from OpenBoard and AOSP LatinIME. The source archive preserves upstream copyright notices and GPL-3.0, Apache-2.0 and CC BY-SA 4.0 license texts where applicable. See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and the upstream README inside the source archive.
 
-Development screenshot highlighting wallpaper continuity and translucent keyboard keys over a multicolor background.
-
-### Alpine Sunset · Stack
-
-<p align="center"><a href="art/alpine-sunset-ops-terminal-stack.png"><img src="art/alpine-sunset-ops-terminal-stack.png" width="300" alt="Development screenshot showing two Stack shells, translucent keyboard and a colorful mountain wallpaper"></a></p>
-
-Development screenshot showing the mountain wallpaper running continuously behind the Stack panels and keyboard.
-
-## 04 / Source and licensing
-
-[HeliBoard](https://github.com/HeliBorg/HeliBoard) is the leading foundation candidate. [BlurBoard](https://github.com/HansHolz09/BlurBoard) is being reviewed for window blur, and [Simple Keyboard](https://github.com/rkkr/simple-keyboard) is another candidate. No upstream code has been imported into this repository.
-
-The final foundation and repository license are pending review. HeliBoard and BlurBoard state GPLv3 licensing; any use of their code must preserve applicable notices and meet their license requirements. The exact font and other assets also require license verification.
-
-[Roadmap](ROADMAP.md) · [Security policy](SECURITY.md) · [BLACKARCH OPS profile](https://github.com/Sylviomanuel-netizen)
+The banner and icon are project artwork; the banner is a concept render, not a screenshot.

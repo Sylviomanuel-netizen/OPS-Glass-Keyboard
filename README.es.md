@@ -1,33 +1,17 @@
-![OPS GLASS — BLACKARCH OPS KEYBOARD](art/ops-glass-blackarch-ops.png)
+![OPS GLASS — BLACKARCH OPS Keyboard](art/ops-glass-hero.png)
 
 <h1 align="center">OPS GLASS</h1>
-<p align="center"><strong>BLACKARCH KEYBOARD · Una compañera para OPS Terminal</strong></p>
-<p align="center"><img alt="Estado: diseño e investigación" src="https://img.shields.io/badge/ESTADO-INVESTIGACI%C3%93N-55EFDD?style=for-the-badge"> <img alt="Android" src="https://img.shields.io/badge/ANDROID-101827?style=for-the-badge&logo=android&logoColor=55EFDD"> <img alt="Aurora" src="https://img.shields.io/badge/AURORA-CIAN%20%2B%20VIOLETA-CF85FF?style=for-the-badge"></p>
+<p align="center"><strong>BLACKARCH OPS KEYBOARD · Compañero de OPS Terminal</strong></p>
+<p align="center"><img src="art/ops-glass-icon.png" width="112" alt="Icono de OPS GLASS"></p>
 
-[English](README.md) · [Hoja de ruta](ROADMAP.md) · [Seguridad](SECURITY.md) · [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal)
+[English](README.md) · [Hoja de ruta](ROADMAP.md) · [Seguridad](SECURITY.md) · [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) · [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard)
 
-## 01 / El proyecto
+OPS GLASS es un prototipo independiente de teclado para Android con una identidad de cristal cian y negro. Es un proyecto separado de [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard).
 
-OPS GLASS es un teclado Android independiente **en planificación**, diseñado para complementar [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) y poder utilizarse con otras aplicaciones compatibles. La identidad Aurora combina cian, turquesa, violeta y superficies oscuras de estilo cristal.
+> **ALPHA · EN DESARROLLO** — El usuario informó que se compiló un APK de prueba `0.1.1-alpha` basado en HeliBoard. La fuente publicada se reconstruyó desde el commit fijado y las transformaciones registradas. El icono añadido para esta publicación **todavía no se ha compilado ni probado**. No hay APK publicado en este repositorio.
 
-**Estado actual:** investigación y diseño. Aún no hay código de teclado, APK, versión descargable ni compatibilidad validada. La imagen superior es una ilustración conceptual.
+La fuente completa está en [ops-glass-0.1.1-alpha-source.zip](source/ops-glass-0.1.1-alpha-source.zip). Requiere JDK 17, Android SDK API 37, Gradle 9.7.1 y NDK `28.0.13004108`. Después de revisar las licencias del SDK, descomprime el archivo y ejecuta `./gradlew assembleDebug` en la carpeta resultante.
 
-## 02 / Diseño previsto
+El prototipo solicita transparencia en la ventana del teclado, pero la visibilidad del fondo depende de Android, el dispositivo y la aplicación de abajo. Faltan pruebas de compatibilidad, espacio, accesibilidad y privacidad. El APK informado declaraba permisos de diccionario, arranque y vibración; no declaraba internet, micrófono ni contactos. Consulta [seguridad](SECURITY.md) y [validación](docs/VALIDATION.md).
 
-- Superficies translúcidas, teclas redondeadas y temas personalizables.
-- Aurora, BlackArch Red, Monochrome y Violet.
-- Controles opcionales para terminal, sin duplicar las teclas extra por defecto.
-- Inglés y español; opciones de altura, color, opacidad y espaciado.
-- Privacidad local: se pretende evitar internet, telemetría, anuncios y recopilación innecesaria.
-
-Las funciones son objetivos de diseño, no características implementadas. La transparencia real y el desenfoque dependen del sistema, el dispositivo y el contenido dibujado detrás del teclado; se investigará una alternativa legible.
-
-## 03 / Relación con OPS Terminal
-
-Se recomienda seguir [OPS Terminal](https://github.com/Sylviomanuel-netizen/OPS-Terminal) como proyecto complementario. La integración y los controles de terminal se validarán durante el desarrollo. OPS GLASS no requiere modificar la instalación actual de OPS Terminal.
-
-## 04 / Investigación y licencia
-
-[HeliBoard](https://github.com/HeliBorg/HeliBoard) es la base candidata; [BlurBoard](https://github.com/HansHolz09/BlurBoard) y [Simple Keyboard](https://github.com/rkkr/simple-keyboard) están bajo evaluación. La selección final y la licencia del repositorio se confirmarán tras revisar el código y sus dependencias. HeliBoard y BlurBoard declaran GPLv3; si se utiliza su código se conservarán sus avisos y se cumplirán sus requisitos.
-
-[Hoja de ruta](ROADMAP.md) · [Seguridad](SECURITY.md) · [Alcance de investigación](docs/TRANSPARENCY.md)
+Basado en HeliBoard, OpenBoard y AOSP; se conservan sus avisos y licencias en el archivo fuente. Créditos: Juan Favela y SOL (asistencia de IA); mantenimiento por BLACKARCH OPS. El banner es una ilustración conceptual.
