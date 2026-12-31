@@ -32,7 +32,7 @@ OPS GLASS is an independent Android keyboard prototype designed to complement OP
 
 The alpha adds an Aurora palette, rounded keys, borders and OPS GLASS spacebar branding. It requests an alpha-capable IME window with a fallback, but what appears behind a keyboard depends on Android, the underlying app and device compositor. Visual appearance, touch handling, insets, accessibility and transparency remain to be validated for this source snapshot.
 
-The separate [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard) project uses a different Simple Keyboard foundation. A historical Hacker's Keyboard compatibility experiment remains separate from this HeliBoard-based source archive.
+The separate [OPS Keyboard](https://github.com/Sylviomanuel-netizen/OPS-Keyboard) project uses a different Simple Keyboard foundation. A historical [Hacker's Keyboard compatibility experiment](source/ops-glass-hacker-0.2.0-alpha-source.zip) is preserved separately. The operator reported that its spacebar was obscured; it is not a stable release.
 
 ## 03 / Source and build
 
@@ -41,6 +41,8 @@ The complete reconstructed source is available as [ops-glass-0.1.1-alpha-source.
 ```text
 d8865854cb295cff84ded574d0559bd908f9e6d654ab3160667d64862b32a19f  ops-glass-0.1.1-alpha-source.zip
 ```
+
+The historical compatibility experiment is available separately as [ops-glass-hacker-0.2.0-alpha-source.zip](source/ops-glass-hacker-0.2.0-alpha-source.zip); its SHA-256 is `d486023d32433bdbfcec3c6ba4a0b0af81be235b0bff55e0cbc6c720db355b82`. It is based on Hacker's Keyboard 1.41.1, retains its Apache-2.0 license and excludes the upstream voice JAR from the build.
 
 The source uses JDK 17, Android SDK API 37, Gradle 9.7.1 and NDK `28.0.13004108`. After reviewing SDK licenses and installing required components in an appropriate SDK environment:
 
